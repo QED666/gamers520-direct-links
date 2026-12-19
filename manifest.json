@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Gamers520 网盘直链",
+  "version": "1.0.0",
+  "description": "在 520.gamers520.com 资源页把网盘二维码换成可点击的直链按钮和「复制链接」，不用扫码。",
+  "permissions": ["clipboardWrite"],
+  "content_scripts": [
+    {
+      "matches": [
+        "https://520.gamers520.com/*",
+        "http://520.gamers520.com/*"
+      ],
+      "js": ["content.js"],
+      "run_at": "document_end"
+    }
+  ]
+}
